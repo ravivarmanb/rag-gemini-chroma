@@ -1,0 +1,11 @@
+streamlit
+chromadb
+tiktoken
+google-generativeai
+watchdog
+python-dotenv
+PyPDF2
+python-docx
+openpyxl
+pandas
+scikit-learn
